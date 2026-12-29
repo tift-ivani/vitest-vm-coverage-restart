@@ -1,0 +1,10 @@
+{
+  "name": "vitest-vm-coverage-restart",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:vm": "vitest run --coverage --pool=vmThreads",
+    "test:no-isolate": "vitest run --coverage --pool=threads --no-isolate"
+  },
+  "devDependencies": { "@vitest/coverage-v8": "5.1.2", "vitest": "5.1.2" }
+}
